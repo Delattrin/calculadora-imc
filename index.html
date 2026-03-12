@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <form class="formulario" onsubmit="return calcular(event)">
+        <label>Digite seu peso:</label> <br/>
+       <input class="form" type="number" step="1" min="0" name="peso" id="peso" placeholder="Exemplo: 65"/>
+    
+        <label>Digite sua altura:</label> <br/>
+       <input class="form" type="number" step="0.01" min="0" name="altura" id="altura" placeholder="Exemplo: 1.80"/>
+    
+        <input type="submit" value="Calcular o IMC">
+    </form>
+
+    <div id="resultado"></div>
+<img id="imagem-estado" src="" alt="Resultado do IMC" style="display: none; max-width: 200px;">
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
